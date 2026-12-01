@@ -1,0 +1,25 @@
+{
+  "mode": "lora-step",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "seed": 3091,
+  "torch": "2.5.1+cu124",
+  "transformers": "4.51.3",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "data_sha256": "56d0fbc8be08825620b9d3ca6594e34fdc1e043858e41ff66cf8df500b78a439",
+  "source_sha256": {
+    "experiment.py": "f8e680bca175c12c3f5c8996168810f004bc3348cdf325d037858b288e2276e0",
+    "benchmark_data.py": "2d8868f816a9dd4549e2e301917f41f3febdd6039adeacee379a6814a5413c6a",
+    "generate.py": "148f9f428f22748034014f0c56c2a6ee44ed55d7b00fbed1904fa7b0da49f02c",
+    "verify.py": "8de4fcb940d83a04f4ff9248c6c341fcfb088ca5b99b06856ce15f2b94a3d768"
+  },
+  "frame_sizes": {
+    "single": 896,
+    "pieces": 896,
+    "pair": 560,
+    "replay": 392
+  },
+  "model_load_seconds": 1.936
+}

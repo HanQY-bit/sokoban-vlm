@@ -1,0 +1,18 @@
+{
+  "episode_id": "13deef24b51f",
+  "split": "train",
+  "frames": 7,
+  "side_pixels": 392,
+  "input_tokens": 925,
+  "supervised_tokens": 3,
+  "loss": 0.7288272380828857,
+  "trainable_parameters": 1843200,
+  "rank": 8,
+  "alpha": 16,
+  "learning_rate": 0.0001,
+  "updated": true,
+  "seconds": 0.87,
+  "peak_allocated_mib": 12529.4,
+  "peak_reserved_mib": 13006.0,
+  "total_seconds": 2.997
+}

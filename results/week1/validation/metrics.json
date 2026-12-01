@@ -1,0 +1,54 @@
+{
+  "single": {
+    "correct": 20,
+    "total": 40,
+    "invalid": 0,
+    "majority_count": 20,
+    "peak_allocated_mib": 7572.9,
+    "peak_reserved_mib": 7890.0,
+    "mean_seconds": 0.49
+  },
+  "pair": {
+    "correct": 3,
+    "total": 40,
+    "invalid": 0,
+    "majority_count": 20,
+    "peak_allocated_mib": 7497.4,
+    "peak_reserved_mib": 7890.0,
+    "mean_seconds": 0.387
+  },
+  "replay": {
+    "correct": 3,
+    "total": 40,
+    "invalid": 0,
+    "majority_count": 20,
+    "peak_allocated_mib": 7500.6,
+    "peak_reserved_mib": 7890.0,
+    "mean_seconds": 0.405
+  },
+  "pieces": {
+    "correct": 0,
+    "total": 40,
+    "invalid": 0,
+    "majority_count": 2,
+    "peak_allocated_mib": 7586.8,
+    "peak_reserved_mib": 7890.0,
+    "mean_seconds": 0.689
+  },
+  "replay_dead_exact": {
+    "correct": 3,
+    "total": 20,
+    "invalid": 0
+  },
+  "replay_false_alarm": {
+    "false_alarms": 20,
+    "invalid": 0,
+    "total": 20
+  },
+  "single_given_correct_piece_positions": {
+    "correct": 0,
+    "total": 0,
+    "invalid": 0
+  },
+  "total_seconds": 81.726
+}

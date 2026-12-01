@@ -1,0 +1,6 @@
+-r requirements.txt
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0

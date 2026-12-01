@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>推箱子回放标注浏览器</title>
+<style>body{font:18px system-ui;max-width:680px;margin:2rem auto;padding:0 1rem}img{display:block;width:min(100%,480px);margin:1em 0}button,select,input{font:inherit}</style>
+<h1>推箱子回放标注浏览器</h1><p>蓝点是玩家，棕块是箱子，绿环是目标。拖动滑块，找出第一次让箱子再也推不到目标的动作。</p>
+<label>关卡 <select id="episode"></select></label><img id="board" alt="当前步的棋盘"><label>回放步数 <input id="step" type="range" min="0" max="6" value="0"><output id="number"></output></label>
+<p><button id="reveal">查看求解器标注</button> <output id="answer"></output></p>
+<script>
+fetch('data/episodes.json').then(r=>r.json()).then(rows=>{
+ const byId=id=>document.getElementById(id);
+ const episode=byId('episode'),step=byId('step');
+ for(const row of rows)episode.add(new Option(row.id+' · '+row.split,row.id));
+ function draw(){byId('board').src='data/'+episode.value+'/'+step.value+'.png';byId('number').textContent=step.value;}
+ episode.onchange=()=>{step.value=0;byId('answer').textContent='';draw()};
+ step.oninput=draw;
+ byId('reveal').onclick=()=>{const n=rows.find(r=>r.id===episode.value).first_dead_step;byId('answer').textContent=n?'第 '+n+' 步首次无解':'回放结束时仍有解';};
+ draw();
+}).catch(()=>document.getElementById('answer').textContent='无法加载数据，请先生成数据并通过本地服务器访问。');
+</script></html>
